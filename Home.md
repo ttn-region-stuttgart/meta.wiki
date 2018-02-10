@@ -1,5 +1,5 @@
 # Übersicht
-In diesem Wiki Werden wir folgendes festhalten
+In diesem Wiki wollen wir folgendes festhalten
 * Protokolle
 * Beschreibungen der Projekte
 * usw.

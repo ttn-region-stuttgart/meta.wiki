@@ -16,8 +16,8 @@ Hier gehts um Erfahrung mit diverser Hardware ....
 **** Featherwing GPS
 **** Akku mit Feather-JST-Stecker
 **** u.fl zu Antenne (typ. via SMA-Stecker)
-*** Software: Arduino (Octopus)
+*** Software: Arduino (Adafruit Tutorials)
 *** Erfahrung:
 **** t-pi: Selbst beim "fertigen" Feather Lora M0 muss ein Kabel gelötet werden, damit die Arduino LMIC-Lib läuft O_o
-**** GPS hat schnell Fix am Fenster
-**** Tests nicht erfolgreich / Data transmit im Server aber kein Mapping
+**** t-pi: GPS hat schnell Fix am Fenster
+**** t-pi: Tests Mitte Mai nicht erfolgreich / Data transmit im Server aber kein Mapping...
